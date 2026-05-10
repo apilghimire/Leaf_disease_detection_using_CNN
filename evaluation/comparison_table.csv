@@ -1,0 +1,4 @@
+model,display_name,accuracy_%,macro_f1,macro_precision,macro_recall,latency_ms_img,latency_ms_b32,total_params,weighted_score,is_winner
+finetune,MobileNetV2,97.63,0.9678,0.9712,0.9652,62.606,1780.53,2235401,0.99,True
+improved,Improved CNN,85.66,0.8032,0.8368,0.7925,68.218,2030.148,1575177,0.2543,False
+baseline,Baseline CNN,79.83,0.7321,0.7592,0.7157,62.31,1821.226,391689,0.2,False

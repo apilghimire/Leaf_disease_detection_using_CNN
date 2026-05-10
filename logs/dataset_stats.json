@@ -1,0 +1,43 @@
+{
+  "class_names": [
+    "Rice__BacterialLeafBlight",
+    "Rice__BrownSpot",
+    "Rice__Healthy",
+    "Rice__Hispa",
+    "Rice__LeafBlast",
+    "Rice__LeafScald",
+    "Rice__LeafSmut",
+    "Rice__NarrowBrownLeafSpot",
+    "Rice__NeckBlast"
+  ],
+  "num_classes": 9,
+  "splits": {
+    "train": {
+      "Rice__BrownSpot": 1600,
+      "Rice__BacterialLeafBlight": 1600,
+      "Rice__NarrowBrownLeafSpot": 355,
+      "Rice__LeafSmut": 1600,
+      "Rice__Hispa": 345,
+      "Rice__Healthy": 347,
+      "Rice__NeckBlast": 363,
+      "Rice__LeafBlast": 360,
+      "Rice__LeafScald": 365
+    },
+    "val": {
+      "Rice__Healthy": 86,
+      "Rice__BrownSpot": 400,
+      "Rice__BacterialLeafBlight": 400,
+      "Rice__LeafSmut": 400,
+      "Rice__LeafBlast": 89,
+      "Rice__Hispa": 86,
+      "Rice__LeafScald": 91,
+      "Rice__NarrowBrownLeafSpot": 88,
+      "Rice__NeckBlast": 90
+    }
+  },
+  "total_images": 8665,
+  "input_size": [
+    224,
+    224
+  ]
+}

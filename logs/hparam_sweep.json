@@ -1,0 +1,62 @@
+{
+  "sweep_epochs": 15,
+  "configs": [
+    {
+      "lr": 0.001,
+      "batch_size": 32,
+      "dropout": 0.3,
+      "optimizer": "Adam",
+      "extra_block": false,
+      "best_val_acc": 74.34
+    },
+    {
+      "lr": 0.0005,
+      "batch_size": 32,
+      "dropout": 0.4,
+      "optimizer": "Adam",
+      "extra_block": true,
+      "best_val_acc": 79.77
+    },
+    {
+      "lr": 0.001,
+      "batch_size": 64,
+      "dropout": 0.5,
+      "optimizer": "Adam",
+      "extra_block": true,
+      "best_val_acc": 79.54
+    },
+    {
+      "lr": 0.001,
+      "batch_size": 32,
+      "dropout": 0.3,
+      "optimizer": "SGD_mom",
+      "extra_block": false,
+      "best_val_acc": 63.18
+    },
+    {
+      "lr": 0.0005,
+      "batch_size": 64,
+      "dropout": 0.4,
+      "optimizer": "Adam",
+      "extra_block": true,
+      "best_val_acc": 80.12
+    },
+    {
+      "lr": 0.0002,
+      "batch_size": 32,
+      "dropout": 0.5,
+      "optimizer": "AdamW",
+      "extra_block": true,
+      "best_val_acc": 78.73
+    }
+  ],
+  "winner_idx": 4,
+  "winner_config": {
+    "lr": 0.0005,
+    "batch_size": 64,
+    "dropout": 0.4,
+    "optimizer": "Adam",
+    "extra_block": true,
+    "best_val_acc": 80.12
+  }
+}

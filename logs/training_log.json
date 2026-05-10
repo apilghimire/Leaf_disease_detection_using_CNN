@@ -1,0 +1,55 @@
+{
+  "project": "CT6057NI Rice Leaf Disease Classification",
+  "generated_at": "2026-05-18T12:23:56.017536Z",
+  "dataset": {
+    "source": "https://www.kaggle.com/datasets/yusufmurtaza01/rice-leaf-diseases",
+    "class_names": [
+      "Rice__BacterialLeafBlight",
+      "Rice__BrownSpot",
+      "Rice__Healthy",
+      "Rice__Hispa",
+      "Rice__LeafBlast",
+      "Rice__LeafScald",
+      "Rice__LeafSmut",
+      "Rice__NarrowBrownLeafSpot",
+      "Rice__NeckBlast"
+    ],
+    "num_classes": 9,
+    "total_images": 8665,
+    "split_sizes": {
+      "train": 6935,
+      "val": 1730
+    }
+  },
+  "models": {
+    "baseline": {
+      "weights_path": "/content/rice_disease/models/final/baseline_best.pt",
+      "log_path": "/content/rice_disease/logs/baseline_training_log.json",
+      "best_val_acc": 79.82658959537572,
+      "total_params": 391689
+    },
+    "improved": {
+      "weights_path": "/content/rice_disease/models/final/improved_best.pt",
+      "log_path": "/content/rice_disease/logs/improved_training_log.json",
+      "hparam_sweep_path": "/content/rice_disease/logs/hparam_sweep.json",
+      "best_val_acc": 85.66473988439306,
+      "total_params": 1575177,
+      "winning_config": {
+        "lr": 0.0005,
+        "batch_size": 64,
+        "dropout": 0.4,
+        "optimizer": "Adam",
+        "extra_block": true,
+        "best_val_acc": 80.12,
+        "epochs": 30
+      }
+    },
+    "finetune": {
+      "weights_path": "/content/rice_disease/models/final/finetune_best.pt",
+      "log_path": "/content/rice_disease/logs/finetune_training_log.json",
+      "base_model": "MobileNetV2",
+      "best_val_acc": 97.57225433526011,
+      "total_params": 2235401
+    }
+  }
+}

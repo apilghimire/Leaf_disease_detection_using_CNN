@@ -1,0 +1,32 @@
+{
+  "data_root": "/content/rice_disease/data/processed",
+  "class_names": [
+    "Rice__BacterialLeafBlight",
+    "Rice__BrownSpot",
+    "Rice__Healthy",
+    "Rice__Hispa",
+    "Rice__LeafBlast",
+    "Rice__LeafScald",
+    "Rice__LeafSmut",
+    "Rice__NarrowBrownLeafSpot",
+    "Rice__NeckBlast"
+  ],
+  "num_classes": 9,
+  "input_size": [
+    224,
+    224
+  ],
+  "mean": [
+    0.485,
+    0.456,
+    0.406
+  ],
+  "std": [
+    0.229,
+    0.224,
+    0.225
+  ],
+  "train_batch_size": 32,
+  "val_batch_size": 32,
+  "num_workers": 2
+}

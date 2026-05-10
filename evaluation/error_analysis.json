@@ -1,0 +1,706 @@
+{
+  "models": {
+    "baseline": {
+      "misclassified": {
+        "Rice__BacterialLeafBlight": [
+          {
+            "path": "/content/rice_disease/data/processed/val/Rice__BacterialLeafBlight/r6k_test_blight_rotated_045_jpg.rf.68044ee46f517ec82a5b99293a4179b3.jpg",
+            "true_label": "Rice__BacterialLeafBlight",
+            "pred_label": "Rice__BrownSpot",
+            "confidence": 0.5096
+          },
+          {
+            "path": "/content/rice_disease/data/processed/val/Rice__BacterialLeafBlight/r6k_test_img_blb_85_jpg.rf.24bacf8ad5800d8b577fc8e5a835af75.jpg",
+            "true_label": "Rice__BacterialLeafBlight",
+            "pred_label": "Rice__BrownSpot",
+            "confidence": 0.6528
+          },
+          {
+            "path": "/content/rice_disease/data/processed/val/Rice__BacterialLeafBlight/r6k_train_blight_orig_001_jpg.rf.31b97e5de5959342c725d4400b733d40.jpg",
+            "true_label": "Rice__BacterialLeafBlight",
+            "pred_label": "Rice__BrownSpot",
+            "confidence": 0.4941
+          },
+          {
+            "path": "/content/rice_disease/data/processed/val/Rice__BacterialLeafBlight/r6k_train_blight_orig_001_jpg.rf.34683e43b4c64c721d4b927d2f273b8c.jpg",
+            "true_label": "Rice__BacterialLeafBlight",
+            "pred_label": "Rice__BrownSpot",
+            "confidence": 0.5519
+          },
+          {
+            "path": "/content/rice_disease/data/processed/val/Rice__BacterialLeafBlight/r6k_train_blight_orig_001_jpg.rf.7d47907b6086772199de62bd5e0c055c.jpg",
+            "true_label": "Rice__BacterialLeafBlight",
+            "pred_label": "Rice__LeafSmut",
+            "confidence": 0.6073
+          }
+        ],
+        "Rice__BrownSpot": [
+          {
+            "path": "/content/rice_disease/data/processed/val/Rice__BrownSpot/r6k_train_brownspot_orig_003_jpg.rf.1030f80a872da6afe40445e512f4ad99.jpg",
+            "true_label": "Rice__BrownSpot",
+            "pred_label": "Rice__Healthy",
+            "confidence": 0.4087
+          },
+          {
+            "path": "/content/rice_disease/data/processed/val/Rice__BrownSpot/r6k_train_brownspot_orig_003_jpg.rf.159619169f3e03c977649993940d7735.jpg",
+            "true_label": "Rice__BrownSpot",
+            "pred_label": "Rice__Healthy",
+            "confidence": 0.3981
+          },
+          {
+            "path": "/content/rice_disease/data/processed/val/Rice__BrownSpot/r6k_train_brownspot_orig_007_jpg.rf.b7731329b2d6fbb67fb855ec9bdef0c2.jpg",
+            "true_label": "Rice__BrownSpot",
+            "pred_label": "Rice__Hispa",
+            "confidence": 0.4065
+          },
+          {
+            "path": "/content/rice_disease/data/processed/val/Rice__BrownSpot/r6k_train_brownspot_orig_011_jpg.rf.79a2041ef65943967ac03c615f2b9792.jpg",
+            "true_label": "Rice__BrownSpot",
+            "pred_label": "Rice__BacterialLeafBlight",
+            "confidence": 0.5972
+          },
+          {
+            "path": "/content/rice_disease/data/processed/val/Rice__BrownSpot/r6k_train_brownspot_orig_011_jpg.rf.910aa03a262ad5f59d5ba04dad02cd71.jpg",
+            "true_label": "Rice__BrownSpot",
+            "pred_label": "Rice__BacterialLeafBlight",
+            "confidence": 0.5878
+          }
+        ],
+        "Rice__Healthy": [
+          {
+            "path": "/content/rice_disease/data/processed/val/Rice__Healthy/rls_test_aug_0_822_jpg.rf.dc393ef91128a2a2434c841b4f8adb53.jpg",
+            "true_label": "Rice__Healthy",
+            "pred_label": "Rice__Hispa",
+            "confidence": 0.5268
+          },
+          {
+            "path": "/content/rice_disease/data/processed/val/Rice__Healthy/rls_test_aug_0_925_jpg.rf.9b3b704b2df0209f21f0e66cb4b3340d.jpg",
+            "true_label": "Rice__Healthy",
+            "pred_label": "Rice__Hispa",
+            "confidence": 0.5015
+          },
+          {
+            "path": "/content/rice_disease/data/processed/val/Rice__Healthy/rls_train_Healthy_rice_leaf-20-_jpg.rf.81554100bc70ad5a63e87bea5c6713a3.jpg",
+            "true_label": "Rice__Healthy",
+            "pred_label": "Rice__BacterialLeafBlight",
+            "confidence": 0.8496
+          },
+          {
+            "path": "/content/rice_disease/data/processed/val/Rice__Healthy/rls_train_aug_0_1149_jpg.rf.ad94ac2eebdeee951162ca6fa518b58d.jpg",
+            "true_label": "Rice__Healthy",
+            "pred_label": "Rice__BacterialLeafBlight",
+            "confidence": 0.3412
+          },
+          {
+            "path": "/content/rice_disease/data/processed/val/Rice__Healthy/rls_train_aug_0_1295_jpg.rf.0eb8657005b2d79cb71d151cae02a035.jpg",
+            "true_label": "Rice__Healthy",
+            "pred_label": "Rice__BrownSpot",
+            "confidence": 0.479
+          }
+        ],
+        "Rice__Hispa": [
+          {
+            "path": "/content/rice_disease/data/processed/val/Rice__Hispa/rls_test_aug_0_14_jpg.rf.beed736d49bb4b86638a67ec9068ebde.jpg",
+            "true_label": "Rice__Hispa",
+            "pred_label": "Rice__Healthy",
+            "confidence": 0.6821
+          },
+          {
+            "path": "/content/rice_disease/data/processed/val/Rice__Hispa/rls_train_aug_0_1056_jpg.rf.0290e5fe36c67ec13f06fd31d23a9fde.jpg",
+            "true_label": "Rice__Hispa",
+            "pred_label": "Rice__Healthy",
+            "confidence": 0.6017
+          },
+          {
+            "path": "/content/rice_disease/data/processed/val/Rice__Hispa/rls_train_aug_0_1466_jpg.rf.622c150820c6273d6e48b9abb508b579.jpg",
+            "true_label": "Rice__Hispa",
+            "pred_label": "Rice__BacterialLeafBlight",
+            "confidence": 0.5919
+          },
+          {
+            "path": "/content/rice_disease/data/processed/val/Rice__Hispa/rls_train_aug_0_1466_jpg.rf.e98e56a9800022b9b248191a3cddf6e4.jpg",
+            "true_label": "Rice__Hispa",
+            "pred_label": "Rice__BacterialLeafBlight",
+            "confidence": 0.6906
+          },
+          {
+            "path": "/content/rice_disease/data/processed/val/Rice__Hispa/rls_train_aug_0_1599_jpg.rf.7fe47095f33ff7209805497d5b3cacb0.jpg",
+            "true_label": "Rice__Hispa",
+            "pred_label": "Rice__BacterialLeafBlight",
+            "confidence": 0.6841
+          }
+        ],
+        "Rice__LeafBlast": [
+          {
+            "path": "/content/rice_disease/data/processed/val/Rice__LeafBlast/rls_test_aug_0_2054_jpg.rf.1c5d4d70dd9b34f0094efdb0f4545aff.jpg",
+            "true_label": "Rice__LeafBlast",
+            "pred_label": "Rice__BacterialLeafBlight",
+            "confidence": 0.423
+          },
+          {
+            "path": "/content/rice_disease/data/processed/val/Rice__LeafBlast/rls_test_aug_0_440_jpg.rf.51b71c375f3677537053ab77e851fab7.jpg",
+            "true_label": "Rice__LeafBlast",
+            "pred_label": "Rice__BacterialLeafBlight",
+            "confidence": 0.3765
+          },
+          {
+            "path": "/content/rice_disease/data/processed/val/Rice__LeafBlast/rls_test_aug_0_626_jpg.rf.7c16e725b1537f08b54f27cfae6d02ed.jpg",
+            "true_label": "Rice__LeafBlast",
+            "pred_label": "Rice__NarrowBrownLeafSpot",
+            "confidence": 0.3408
+          },
+          {
+            "path": "/content/rice_disease/data/processed/val/Rice__LeafBlast/rls_test_aug_0_986_jpg.rf.5feeb76d2d40ff28425b5f020a2de326.jpg",
+            "true_label": "Rice__LeafBlast",
+            "pred_label": "Rice__BacterialLeafBlight",
+            "confidence": 0.4014
+          },
+          {
+            "path": "/content/rice_disease/data/processed/val/Rice__LeafBlast/rls_train_20231006_164402_jpg.rf.1e28d781239b264ba58769db7b24d273.jpg",
+            "true_label": "Rice__LeafBlast",
+            "pred_label": "Rice__BrownSpot",
+            "confidence": 0.7065
+          }
+        ],
+        "Rice__LeafScald": [
+          {
+            "path": "/content/rice_disease/data/processed/val/Rice__LeafScald/rls_test_aug_0_1146_jpg.rf.d5f2b287c509c048a82fc825ec68d9de.jpg",
+            "true_label": "Rice__LeafScald",
+            "pred_label": "Rice__BacterialLeafBlight",
+            "confidence": 0.7495
+          },
+          {
+            "path": "/content/rice_disease/data/processed/val/Rice__LeafScald/rls_test_aug_0_1577_jpg.rf.815f38dcfeeed6f1e20dc8e3e8d6096b.jpg",
+            "true_label": "Rice__LeafScald",
+            "pred_label": "Rice__BrownSpot",
+            "confidence": 0.3824
+          },
+          {
+            "path": "/content/rice_disease/data/processed/val/Rice__LeafScald/rls_test_aug_0_2138_jpg.rf.a2ab254910b3ffa0d667827630b32f38.jpg",
+            "true_label": "Rice__LeafScald",
+            "pred_label": "Rice__BacterialLeafBlight",
+            "confidence": 0.2983
+          },
+          {
+            "path": "/content/rice_disease/data/processed/val/Rice__LeafScald/rls_test_aug_0_2440_jpg.rf.5aa82e7a9c2bc81dbea01b2af7b19c1a.jpg",
+            "true_label": "Rice__LeafScald",
+            "pred_label": "Rice__BacterialLeafBlight",
+            "confidence": 0.5475
+          },
+          {
+            "path": "/content/rice_disease/data/processed/val/Rice__LeafScald/rls_test_aug_0_3711_jpg.rf.07abb2aedd232b0b266c47925aad8eb7.jpg",
+            "true_label": "Rice__LeafScald",
+            "pred_label": "Rice__BacterialLeafBlight",
+            "confidence": 0.4014
+          }
+        ],
+        "Rice__LeafSmut": [
+          {
+            "path": "/content/rice_disease/data/processed/val/Rice__LeafSmut/r6k_test_Blast_12-2-_jpg.rf.869753fdc1b9e271ed40feaa157a261f.jpg",
+            "true_label": "Rice__LeafSmut",
+            "pred_label": "Rice__Hispa",
+            "confidence": 0.425
+          },
+          {
+            "path": "/content/rice_disease/data/processed/val/Rice__LeafSmut/r6k_test_blast_rotated_005_jpg.rf.129eccd0226d02cd1a3936ddcb89d0a8.jpg",
+            "true_label": "Rice__LeafSmut",
+            "pred_label": "Rice__BrownSpot",
+            "confidence": 0.502
+          },
+          {
+            "path": "/content/rice_disease/data/processed/val/Rice__LeafSmut/r6k_train_Blast_105-2-_jpg.rf.06f6d878b0f3b166feb818bcc8d9bbd0.jpg",
+            "true_label": "Rice__LeafSmut",
+            "pred_label": "Rice__BacterialLeafBlight",
+            "confidence": 0.7043
+          },
+          {
+            "path": "/content/rice_disease/data/processed/val/Rice__LeafSmut/r6k_train_Blast_1085_jpg.rf.6abf9ecd56fb5bea8c2d8871809c3dcf.jpg",
+            "true_label": "Rice__LeafSmut",
+            "pred_label": "Rice__BacterialLeafBlight",
+            "confidence": 0.8431
+          },
+          {
+            "path": "/content/rice_disease/data/processed/val/Rice__LeafSmut/r6k_train_Blast_1116_jpg.rf.bfd5140a906fb0f0ece4c9c9e1386202.jpg",
+            "true_label": "Rice__LeafSmut",
+            "pred_label": "Rice__BacterialLeafBlight",
+            "confidence": 0.8044
+          }
+        ],
+        "Rice__NarrowBrownLeafSpot": [
+          {
+            "path": "/content/rice_disease/data/processed/val/Rice__NarrowBrownLeafSpot/rls_test_aug_0_1282_jpg.rf.cb3a3040be88de69cac1ff8be8d2ca9d.jpg",
+            "true_label": "Rice__NarrowBrownLeafSpot",
+            "pred_label": "Rice__BacterialLeafBlight",
+            "confidence": 0.5241
+          },
+          {
+            "path": "/content/rice_disease/data/processed/val/Rice__NarrowBrownLeafSpot/rls_test_aug_0_1388_jpg.rf.8d6d614224704cdf26f7b000f1de48c4.jpg",
+            "true_label": "Rice__NarrowBrownLeafSpot",
+            "pred_label": "Rice__LeafBlast",
+            "confidence": 0.4932
+          },
+          {
+            "path": "/content/rice_disease/data/processed/val/Rice__NarrowBrownLeafSpot/rls_test_aug_0_3156_jpg.rf.030e6ae52726fea36ae837f33675fbb7.jpg",
+            "true_label": "Rice__NarrowBrownLeafSpot",
+            "pred_label": "Rice__LeafScald",
+            "confidence": 0.3684
+          },
+          {
+            "path": "/content/rice_disease/data/processed/val/Rice__NarrowBrownLeafSpot/rls_test_aug_0_3777_jpg.rf.6965cfb956184065fbef5878850195e7.jpg",
+            "true_label": "Rice__NarrowBrownLeafSpot",
+            "pred_label": "Rice__BacterialLeafBlight",
+            "confidence": 0.4972
+          },
+          {
+            "path": "/content/rice_disease/data/processed/val/Rice__NarrowBrownLeafSpot/rls_test_aug_0_3891_jpg.rf.605adee41e96f0940a954b3628e587a0.jpg",
+            "true_label": "Rice__NarrowBrownLeafSpot",
+            "pred_label": "Rice__LeafScald",
+            "confidence": 0.5464
+          }
+        ]
+      },
+      "total_errors": 40
+    },
+    "improved": {
+      "misclassified": {
+        "Rice__BacterialLeafBlight": [
+          {
+            "path": "/content/rice_disease/data/processed/val/Rice__BacterialLeafBlight/r6k_train_blight_orig_001_jpg.rf.31b97e5de5959342c725d4400b733d40.jpg",
+            "true_label": "Rice__BacterialLeafBlight",
+            "pred_label": "Rice__LeafSmut",
+            "confidence": 0.4219
+          },
+          {
+            "path": "/content/rice_disease/data/processed/val/Rice__BacterialLeafBlight/r6k_train_blight_orig_001_jpg.rf.34683e43b4c64c721d4b927d2f273b8c.jpg",
+            "true_label": "Rice__BacterialLeafBlight",
+            "pred_label": "Rice__LeafSmut",
+            "confidence": 0.4378
+          },
+          {
+            "path": "/content/rice_disease/data/processed/val/Rice__BacterialLeafBlight/r6k_train_blight_orig_001_jpg.rf.7d47907b6086772199de62bd5e0c055c.jpg",
+            "true_label": "Rice__BacterialLeafBlight",
+            "pred_label": "Rice__BrownSpot",
+            "confidence": 0.6408
+          },
+          {
+            "path": "/content/rice_disease/data/processed/val/Rice__BacterialLeafBlight/r6k_train_blight_orig_042_jpg.rf.8ca0edfd54a5e140441d3fe1cb1f830f.jpg",
+            "true_label": "Rice__BacterialLeafBlight",
+            "pred_label": "Rice__LeafSmut",
+            "confidence": 0.9346
+          },
+          {
+            "path": "/content/rice_disease/data/processed/val/Rice__BacterialLeafBlight/r6k_train_blight_rotated_003_jpg.rf.ccd14cb168eced21decdf18ea3bd7d79.jpg",
+            "true_label": "Rice__BacterialLeafBlight",
+            "pred_label": "Rice__Healthy",
+            "confidence": 0.4448
+          }
+        ],
+        "Rice__BrownSpot": [
+          {
+            "path": "/content/rice_disease/data/processed/val/Rice__BrownSpot/r6k_test_img_brown_135_jpg.rf.254c826eb6ee11a39d8734a1dfbbd599.jpg",
+            "true_label": "Rice__BrownSpot",
+            "pred_label": "Rice__Healthy",
+            "confidence": 0.5196
+          },
+          {
+            "path": "/content/rice_disease/data/processed/val/Rice__BrownSpot/r6k_test_img_brown_46_jpg.rf.c1180d13468f01c171d3e57c4adeac72.jpg",
+            "true_label": "Rice__BrownSpot",
+            "pred_label": "Rice__NarrowBrownLeafSpot",
+            "confidence": 0.9275
+          },
+          {
+            "path": "/content/rice_disease/data/processed/val/Rice__BrownSpot/r6k_train_brownspot_orig_003_jpg.rf.159619169f3e03c977649993940d7735.jpg",
+            "true_label": "Rice__BrownSpot",
+            "pred_label": "Rice__Healthy",
+            "confidence": 0.4793
+          },
+          {
+            "path": "/content/rice_disease/data/processed/val/Rice__BrownSpot/r6k_train_brownspot_orig_004_png_jpg.rf.2994fe77256d6362d6a752b9c4d76b9e.jpg",
+            "true_label": "Rice__BrownSpot",
+            "pred_label": "Rice__Healthy",
+            "confidence": 0.6152
+          },
+          {
+            "path": "/content/rice_disease/data/processed/val/Rice__BrownSpot/r6k_train_brownspot_orig_007_jpg.rf.b7731329b2d6fbb67fb855ec9bdef0c2.jpg",
+            "true_label": "Rice__BrownSpot",
+            "pred_label": "Rice__Healthy",
+            "confidence": 0.7093
+          }
+        ],
+        "Rice__Healthy": [
+          {
+            "path": "/content/rice_disease/data/processed/val/Rice__Healthy/rls_train_aug_0_2835_jpg.rf.1bc09f0c16f6a4c4f0659c176d4ef9bb.jpg",
+            "true_label": "Rice__Healthy",
+            "pred_label": "Rice__LeafSmut",
+            "confidence": 0.6495
+          },
+          {
+            "path": "/content/rice_disease/data/processed/val/Rice__Healthy/rls_train_aug_0_344_jpg.rf.174fa1049e48a1d4d8b3193a0cdd4b4f.jpg",
+            "true_label": "Rice__Healthy",
+            "pred_label": "Rice__Hispa",
+            "confidence": 0.4412
+          }
+        ],
+        "Rice__Hispa": [
+          {
+            "path": "/content/rice_disease/data/processed/val/Rice__Hispa/rls_test_aug_0_1097_jpg.rf.42ae9fbe6a03bc41453d86812e852a8c.jpg",
+            "true_label": "Rice__Hispa",
+            "pred_label": "Rice__Healthy",
+            "confidence": 0.6042
+          },
+          {
+            "path": "/content/rice_disease/data/processed/val/Rice__Hispa/rls_test_aug_0_14_jpg.rf.beed736d49bb4b86638a67ec9068ebde.jpg",
+            "true_label": "Rice__Hispa",
+            "pred_label": "Rice__Healthy",
+            "confidence": 0.8839
+          },
+          {
+            "path": "/content/rice_disease/data/processed/val/Rice__Hispa/rls_train_aug_0_1056_jpg.rf.0290e5fe36c67ec13f06fd31d23a9fde.jpg",
+            "true_label": "Rice__Hispa",
+            "pred_label": "Rice__Healthy",
+            "confidence": 0.7564
+          },
+          {
+            "path": "/content/rice_disease/data/processed/val/Rice__Hispa/rls_train_aug_0_1319_jpg.rf.c27da9323408a00363a57ac80d77815e.jpg",
+            "true_label": "Rice__Hispa",
+            "pred_label": "Rice__Healthy",
+            "confidence": 0.6606
+          },
+          {
+            "path": "/content/rice_disease/data/processed/val/Rice__Hispa/rls_train_aug_0_1466_jpg.rf.622c150820c6273d6e48b9abb508b579.jpg",
+            "true_label": "Rice__Hispa",
+            "pred_label": "Rice__LeafScald",
+            "confidence": 0.5803
+          }
+        ],
+        "Rice__LeafBlast": [
+          {
+            "path": "/content/rice_disease/data/processed/val/Rice__LeafBlast/rls_test_aug_0_2054_jpg.rf.1c5d4d70dd9b34f0094efdb0f4545aff.jpg",
+            "true_label": "Rice__LeafBlast",
+            "pred_label": "Rice__BacterialLeafBlight",
+            "confidence": 0.4426
+          },
+          {
+            "path": "/content/rice_disease/data/processed/val/Rice__LeafBlast/rls_test_aug_0_440_jpg.rf.51b71c375f3677537053ab77e851fab7.jpg",
+            "true_label": "Rice__LeafBlast",
+            "pred_label": "Rice__LeafScald",
+            "confidence": 0.4332
+          },
+          {
+            "path": "/content/rice_disease/data/processed/val/Rice__LeafBlast/rls_test_aug_0_626_jpg.rf.7c16e725b1537f08b54f27cfae6d02ed.jpg",
+            "true_label": "Rice__LeafBlast",
+            "pred_label": "Rice__NarrowBrownLeafSpot",
+            "confidence": 0.7071
+          },
+          {
+            "path": "/content/rice_disease/data/processed/val/Rice__LeafBlast/rls_test_aug_0_986_jpg.rf.5feeb76d2d40ff28425b5f020a2de326.jpg",
+            "true_label": "Rice__LeafBlast",
+            "pred_label": "Rice__LeafScald",
+            "confidence": 0.657
+          },
+          {
+            "path": "/content/rice_disease/data/processed/val/Rice__LeafBlast/rls_train_20231006_165351_jpg.rf.6141338a5fb416dadeacfbf35198e0e7.jpg",
+            "true_label": "Rice__LeafBlast",
+            "pred_label": "Rice__BacterialLeafBlight",
+            "confidence": 0.4668
+          }
+        ],
+        "Rice__LeafScald": [
+          {
+            "path": "/content/rice_disease/data/processed/val/Rice__LeafScald/rls_test_aug_0_1146_jpg.rf.d5f2b287c509c048a82fc825ec68d9de.jpg",
+            "true_label": "Rice__LeafScald",
+            "pred_label": "Rice__BacterialLeafBlight",
+            "confidence": 0.5236
+          },
+          {
+            "path": "/content/rice_disease/data/processed/val/Rice__LeafScald/rls_test_aug_0_2440_jpg.rf.5aa82e7a9c2bc81dbea01b2af7b19c1a.jpg",
+            "true_label": "Rice__LeafScald",
+            "pred_label": "Rice__BacterialLeafBlight",
+            "confidence": 0.792
+          },
+          {
+            "path": "/content/rice_disease/data/processed/val/Rice__LeafScald/rls_test_aug_0_916_jpg.rf.6658e4556d7f0f674a0d27e5f0a3a35e.jpg",
+            "true_label": "Rice__LeafScald",
+            "pred_label": "Rice__BacterialLeafBlight",
+            "confidence": 0.5303
+          },
+          {
+            "path": "/content/rice_disease/data/processed/val/Rice__LeafScald/rls_train_aug_0_1034_jpg.rf.052a7ed01033d40c5afede665457fe8a.jpg",
+            "true_label": "Rice__LeafScald",
+            "pred_label": "Rice__BacterialLeafBlight",
+            "confidence": 0.7945
+          },
+          {
+            "path": "/content/rice_disease/data/processed/val/Rice__LeafScald/rls_train_aug_0_1040_jpg.rf.94f82f872672b185950fb15668c2dbb1.jpg",
+            "true_label": "Rice__LeafScald",
+            "pred_label": "Rice__BacterialLeafBlight",
+            "confidence": 0.5238
+          }
+        ],
+        "Rice__LeafSmut": [
+          {
+            "path": "/content/rice_disease/data/processed/val/Rice__LeafSmut/r6k_test_Blast_12-2-_jpg.rf.869753fdc1b9e271ed40feaa157a261f.jpg",
+            "true_label": "Rice__LeafSmut",
+            "pred_label": "Rice__Healthy",
+            "confidence": 0.6776
+          },
+          {
+            "path": "/content/rice_disease/data/processed/val/Rice__LeafSmut/r6k_test_blast_orig_071_JPG_jpg.rf.a6d3e3dc6bba6c71a572672a52507be8.jpg",
+            "true_label": "Rice__LeafSmut",
+            "pred_label": "Rice__BacterialLeafBlight",
+            "confidence": 0.7282
+          },
+          {
+            "path": "/content/rice_disease/data/processed/val/Rice__LeafSmut/r6k_test_blast_rotated_069_JPG_jpg.rf.d023c6b5fb9b695071b1f1a89be9c2c7.jpg",
+            "true_label": "Rice__LeafSmut",
+            "pred_label": "Rice__BacterialLeafBlight",
+            "confidence": 0.9545
+          },
+          {
+            "path": "/content/rice_disease/data/processed/val/Rice__LeafSmut/r6k_train_Blast_1085_jpg.rf.6abf9ecd56fb5bea8c2d8871809c3dcf.jpg",
+            "true_label": "Rice__LeafSmut",
+            "pred_label": "Rice__BacterialLeafBlight",
+            "confidence": 0.9633
+          },
+          {
+            "path": "/content/rice_disease/data/processed/val/Rice__LeafSmut/r6k_train_Blast_1110_jpg.rf.9af8da190955890896adac9cd24ba864.jpg",
+            "true_label": "Rice__LeafSmut",
+            "pred_label": "Rice__BacterialLeafBlight",
+            "confidence": 0.6153
+          }
+        ],
+        "Rice__NarrowBrownLeafSpot": [
+          {
+            "path": "/content/rice_disease/data/processed/val/Rice__NarrowBrownLeafSpot/rls_test_aug_0_1282_jpg.rf.cb3a3040be88de69cac1ff8be8d2ca9d.jpg",
+            "true_label": "Rice__NarrowBrownLeafSpot",
+            "pred_label": "Rice__BacterialLeafBlight",
+            "confidence": 0.4914
+          },
+          {
+            "path": "/content/rice_disease/data/processed/val/Rice__NarrowBrownLeafSpot/rls_test_aug_0_1388_jpg.rf.8d6d614224704cdf26f7b000f1de48c4.jpg",
+            "true_label": "Rice__NarrowBrownLeafSpot",
+            "pred_label": "Rice__LeafBlast",
+            "confidence": 0.4561
+          },
+          {
+            "path": "/content/rice_disease/data/processed/val/Rice__NarrowBrownLeafSpot/rls_test_aug_0_3156_jpg.rf.030e6ae52726fea36ae837f33675fbb7.jpg",
+            "true_label": "Rice__NarrowBrownLeafSpot",
+            "pred_label": "Rice__LeafScald",
+            "confidence": 0.5634
+          },
+          {
+            "path": "/content/rice_disease/data/processed/val/Rice__NarrowBrownLeafSpot/rls_test_aug_0_3777_jpg.rf.6965cfb956184065fbef5878850195e7.jpg",
+            "true_label": "Rice__NarrowBrownLeafSpot",
+            "pred_label": "Rice__BacterialLeafBlight",
+            "confidence": 0.5295
+          },
+          {
+            "path": "/content/rice_disease/data/processed/val/Rice__NarrowBrownLeafSpot/rls_test_aug_0_3891_jpg.rf.605adee41e96f0940a954b3628e587a0.jpg",
+            "true_label": "Rice__NarrowBrownLeafSpot",
+            "pred_label": "Rice__LeafScald",
+            "confidence": 0.7875
+          }
+        ],
+        "Rice__NeckBlast": [
+          {
+            "path": "/content/rice_disease/data/processed/val/Rice__NeckBlast/rls_test_IMG20201109181408_00_jpg.rf.203376c3ca31e8dd08d833e66aaab686.jpg",
+            "true_label": "Rice__NeckBlast",
+            "pred_label": "Rice__LeafScald",
+            "confidence": 0.6703
+          },
+          {
+            "path": "/content/rice_disease/data/processed/val/Rice__NeckBlast/rls_train_IMG20201108163557_00_jpg.rf.336c97f3ac5d0fed58da19c570231d61.jpg",
+            "true_label": "Rice__NeckBlast",
+            "pred_label": "Rice__LeafScald",
+            "confidence": 0.3655
+          },
+          {
+            "path": "/content/rice_disease/data/processed/val/Rice__NeckBlast/rls_train_IMG20201108163557_00_jpg.rf.7e6e8a2db6e74281d24cc0711c719359.jpg",
+            "true_label": "Rice__NeckBlast",
+            "pred_label": "Rice__BacterialLeafBlight",
+            "confidence": 0.3365
+          },
+          {
+            "path": "/content/rice_disease/data/processed/val/Rice__NeckBlast/rls_train_IMG20201108163601_00_jpg.rf.82de8effdf047fa6cbf7b7f4ec7d811c.jpg",
+            "true_label": "Rice__NeckBlast",
+            "pred_label": "Rice__LeafScald",
+            "confidence": 0.5403
+          },
+          {
+            "path": "/content/rice_disease/data/processed/val/Rice__NeckBlast/rls_train_IMG20201108163601_00_jpg.rf.94ce62dd5ed5b2f3189ab438b9817202.jpg",
+            "true_label": "Rice__NeckBlast",
+            "pred_label": "Rice__LeafScald",
+            "confidence": 0.6413
+          }
+        ]
+      },
+      "total_errors": 42
+    },
+    "finetune": {
+      "misclassified": {
+        "Rice__BacterialLeafBlight": [
+          {
+            "path": "/content/rice_disease/data/processed/val/Rice__BacterialLeafBlight/r6k_train_img_blb_75_jpg.rf.05307cf6bca71f10d28f0d3ad068ee55.jpg",
+            "true_label": "Rice__BacterialLeafBlight",
+            "pred_label": "Rice__BrownSpot",
+            "confidence": 0.5088
+          },
+          {
+            "path": "/content/rice_disease/data/processed/val/Rice__BacterialLeafBlight/rls_test_IMG_20231006_165814_jpg.rf.dfb94bb96b87494cb1f883931a7b4d08.jpg",
+            "true_label": "Rice__BacterialLeafBlight",
+            "pred_label": "Rice__BrownSpot",
+            "confidence": 0.9685
+          },
+          {
+            "path": "/content/rice_disease/data/processed/val/Rice__BacterialLeafBlight/rls_train_aug_0_1368_jpg.rf.33b024e59817bb74f85463c3d615f63d.jpg",
+            "true_label": "Rice__BacterialLeafBlight",
+            "pred_label": "Rice__LeafBlast",
+            "confidence": 0.541
+          },
+          {
+            "path": "/content/rice_disease/data/processed/val/Rice__BacterialLeafBlight/rls_train_aug_0_213_jpg.rf.d465863fd7b5e4218c9a99b0d06eeb4a.jpg",
+            "true_label": "Rice__BacterialLeafBlight",
+            "pred_label": "Rice__LeafScald",
+            "confidence": 0.6255
+          },
+          {
+            "path": "/content/rice_disease/data/processed/val/Rice__BacterialLeafBlight/rls_train_aug_0_479_jpg.rf.e6e87f5d5ead050a4948ffc622782fa8.jpg",
+            "true_label": "Rice__BacterialLeafBlight",
+            "pred_label": "Rice__Healthy",
+            "confidence": 0.7198
+          }
+        ],
+        "Rice__BrownSpot": [
+          {
+            "path": "/content/rice_disease/data/processed/val/Rice__BrownSpot/r6k_test_img_brown_135_jpg.rf.254c826eb6ee11a39d8734a1dfbbd599.jpg",
+            "true_label": "Rice__BrownSpot",
+            "pred_label": "Rice__BacterialLeafBlight",
+            "confidence": 0.8232
+          },
+          {
+            "path": "/content/rice_disease/data/processed/val/Rice__BrownSpot/r6k_test_img_brown_25_jpg.rf.0255b7dbda7f55959632802a9e5fec28.jpg",
+            "true_label": "Rice__BrownSpot",
+            "pred_label": "Rice__BacterialLeafBlight",
+            "confidence": 0.5592
+          },
+          {
+            "path": "/content/rice_disease/data/processed/val/Rice__BrownSpot/r6k_train_img_brown_149_jpg.rf.fba2f7c609e81c0742a7470f49d9c4dc.jpg",
+            "true_label": "Rice__BrownSpot",
+            "pred_label": "Rice__BacterialLeafBlight",
+            "confidence": 0.9202
+          },
+          {
+            "path": "/content/rice_disease/data/processed/val/Rice__BrownSpot/r6k_train_img_brown_25_jpg.rf.217e6e6a38043951c6161726cbe1110f.jpg",
+            "true_label": "Rice__BrownSpot",
+            "pred_label": "Rice__BacterialLeafBlight",
+            "confidence": 0.5418
+          },
+          {
+            "path": "/content/rice_disease/data/processed/val/Rice__BrownSpot/rls_test_aug_0_1291_jpg.rf.efcf11976f71ca78e96af3e626045e9e.jpg",
+            "true_label": "Rice__BrownSpot",
+            "pred_label": "Rice__NarrowBrownLeafSpot",
+            "confidence": 0.7151
+          }
+        ],
+        "Rice__Hispa": [
+          {
+            "path": "/content/rice_disease/data/processed/val/Rice__Hispa/rls_train_aug_0_1184_jpg.rf.712afa44b2071652d114523c033eeb52.jpg",
+            "true_label": "Rice__Hispa",
+            "pred_label": "Rice__LeafScald",
+            "confidence": 0.8301
+          }
+        ],
+        "Rice__LeafBlast": [
+          {
+            "path": "/content/rice_disease/data/processed/val/Rice__LeafBlast/rls_test_aug_0_626_jpg.rf.7c16e725b1537f08b54f27cfae6d02ed.jpg",
+            "true_label": "Rice__LeafBlast",
+            "pred_label": "Rice__NarrowBrownLeafSpot",
+            "confidence": 0.9642
+          },
+          {
+            "path": "/content/rice_disease/data/processed/val/Rice__LeafBlast/rls_train_aug_0_2504_jpg.rf.b7206a652d79152a1c68323b3ce7b09d.jpg",
+            "true_label": "Rice__LeafBlast",
+            "pred_label": "Rice__BrownSpot",
+            "confidence": 0.6678
+          },
+          {
+            "path": "/content/rice_disease/data/processed/val/Rice__LeafBlast/rls_train_aug_0_4236_jpg.rf.3d7b0b4163b0f85ec7c7e5de67810b2b.jpg",
+            "true_label": "Rice__LeafBlast",
+            "pred_label": "Rice__BrownSpot",
+            "confidence": 0.6019
+          },
+          {
+            "path": "/content/rice_disease/data/processed/val/Rice__LeafBlast/rls_train_aug_0_4236_jpg.rf.5bcda1baa9b6ccbc0ad7a43d98691e45.jpg",
+            "true_label": "Rice__LeafBlast",
+            "pred_label": "Rice__BrownSpot",
+            "confidence": 0.6649
+          },
+          {
+            "path": "/content/rice_disease/data/processed/val/Rice__LeafBlast/rls_train_aug_0_4236_jpg.rf.6cc9d4ed4e501e2a899aec2725fd193c.jpg",
+            "true_label": "Rice__LeafBlast",
+            "pred_label": "Rice__BrownSpot",
+            "confidence": 0.8406
+          }
+        ],
+        "Rice__LeafScald": [
+          {
+            "path": "/content/rice_disease/data/processed/val/Rice__LeafScald/rls_train_aug_0_1034_jpg.rf.052a7ed01033d40c5afede665457fe8a.jpg",
+            "true_label": "Rice__LeafScald",
+            "pred_label": "Rice__BacterialLeafBlight",
+            "confidence": 0.6357
+          },
+          {
+            "path": "/content/rice_disease/data/processed/val/Rice__LeafScald/rls_train_aug_0_231_jpg.rf.e9ed5e233a412f9f6e3add6bd3f0b050.jpg",
+            "true_label": "Rice__LeafScald",
+            "pred_label": "Rice__BrownSpot",
+            "confidence": 0.4591
+          },
+          {
+            "path": "/content/rice_disease/data/processed/val/Rice__LeafScald/rls_val_aug_0_2241_jpg.rf.3bd6ad8f2fee35d86c2c78e676b9163b.jpg",
+            "true_label": "Rice__LeafScald",
+            "pred_label": "Rice__BacterialLeafBlight",
+            "confidence": 0.4892
+          }
+        ],
+        "Rice__NarrowBrownLeafSpot": [
+          {
+            "path": "/content/rice_disease/data/processed/val/Rice__NarrowBrownLeafSpot/rls_test_aug_0_1282_jpg.rf.cb3a3040be88de69cac1ff8be8d2ca9d.jpg",
+            "true_label": "Rice__NarrowBrownLeafSpot",
+            "pred_label": "Rice__BrownSpot",
+            "confidence": 0.6505
+          },
+          {
+            "path": "/content/rice_disease/data/processed/val/Rice__NarrowBrownLeafSpot/rls_test_aug_0_3156_jpg.rf.030e6ae52726fea36ae837f33675fbb7.jpg",
+            "true_label": "Rice__NarrowBrownLeafSpot",
+            "pred_label": "Rice__LeafScald",
+            "confidence": 0.9588
+          },
+          {
+            "path": "/content/rice_disease/data/processed/val/Rice__NarrowBrownLeafSpot/rls_test_aug_0_4121_jpg.rf.a19330622eaf1a87a63b5c6db7580c3b.jpg",
+            "true_label": "Rice__NarrowBrownLeafSpot",
+            "pred_label": "Rice__BrownSpot",
+            "confidence": 0.8582
+          },
+          {
+            "path": "/content/rice_disease/data/processed/val/Rice__NarrowBrownLeafSpot/rls_train_aug_0_1202_jpg.rf.d53a1f36c07e1c60e995e30761eae945.jpg",
+            "true_label": "Rice__NarrowBrownLeafSpot",
+            "pred_label": "Rice__BrownSpot",
+            "confidence": 0.5144
+          },
+          {
+            "path": "/content/rice_disease/data/processed/val/Rice__NarrowBrownLeafSpot/rls_train_aug_0_2442_jpg.rf.a581770748f9ce2dd74985c7982100c3.jpg",
+            "true_label": "Rice__NarrowBrownLeafSpot",
+            "pred_label": "Rice__LeafScald",
+            "confidence": 0.4697
+          }
+        ]
+      },
+      "total_errors": 24
+    }
+  },
+  "most_confused_pair": {
+    "true": "Rice__LeafBlast",
+    "pred": "Rice__BrownSpot",
+    "rate": 0.0787
+  }
+}
